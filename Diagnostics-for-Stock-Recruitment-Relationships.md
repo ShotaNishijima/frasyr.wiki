@@ -32,8 +32,6 @@ library(frasyr)
 library(stringr)
 ```
 
-frasyrのインストール・読み込み
-
 rvpaデータの読み込み
 
 ``` r
